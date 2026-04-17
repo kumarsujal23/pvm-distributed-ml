@@ -297,6 +297,5 @@ PVM (Parallel Virtual Machine) was developed at Oak Ridge National Laboratory in
 ## Course Information
 
 - **Course**: Advanced Operating System Design (EC60012)
-- **Student**: Kumar Sujal (Roll: 23EC10096)
-- **Partner**: Ishan
+- **Student**: Kumar Sujal 
 - **Date**: April 2026
